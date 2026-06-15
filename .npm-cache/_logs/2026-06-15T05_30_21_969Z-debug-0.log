@@ -1,0 +1,91 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.2
+2 info using node@v24.12.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:G:\Node\FinalExam\.npmrc
+5 silly config load:file:C:\Users\Admin\.npmrc
+6 silly config load:file:C:\Users\Admin\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install react react-dom vite @vitejs/plugin-react concurrently
+8 verbose argv "install" "react" "react-dom" "vite" "@vitejs/plugin-react" "concurrently" "--cache" "G:\\Node\\FinalExam\\.npm-cache"
+9 verbose logfile logs-max:10 dir:G:\Node\FinalExam\.npm-cache\_logs\2026-06-15T05_30_21_969Z-
+10 verbose logfile G:\Node\FinalExam\.npm-cache\_logs\2026-06-15T05_30_21_969Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 silly idealTree buildDeps
+14 silly fetch manifest react@*
+15 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/npm 1809ms
+17 http fetch GET 200 https://registry.npmjs.org/react 2797ms (cache miss)
+18 silly fetch manifest react-dom@*
+19 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/react-dom 2884ms (cache miss)
+21 silly fetch manifest vite@*
+22 silly packumentCache full:https://registry.npmjs.org/vite cache-miss
+23 http fetch GET 200 https://registry.npmjs.org/vite 5813ms (cache miss)
+24 silly fetch manifest @vitejs/plugin-react@*
+25 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fplugin-react cache-miss
+26 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fplugin-react 542ms (cache miss)
+27 silly fetch manifest concurrently@*
+28 silly packumentCache full:https://registry.npmjs.org/concurrently cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/concurrently 216ms (cache miss)
+30 silly placeDep ROOT @vitejs/plugin-react@ OK for: finalexam@1.0.0 want: *
+31 silly placeDep ROOT concurrently@ OK for: finalexam@1.0.0 want: *
+32 silly placeDep ROOT react@ OK for: finalexam@1.0.0 want: *
+33 silly placeDep ROOT react-dom@ OK for: finalexam@1.0.0 want: *
+34 silly placeDep ROOT vite@ OK for: finalexam@1.0.0 want: *
+35 verbose type system
+36 verbose stack FetchError: Invalid response body while trying to fetch https://registry.npmjs.org/@vitejs%2fplugin-react: EPERM: operation not permitted, unlink 'G:\Node\FinalExam\.npm-cache\_cacache\tmp\1c77c756'
+36 verbose stack     at C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\body.js:170:15
+36 verbose stack     at async Response.json (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\body.js:75:17)
+36 verbose stack     at async RegistryFetcher.packument (C:\Program Files\nodejs\node_modules\npm\node_modules\pacote\lib\registry.js:98:25)
+36 verbose stack     at async RegistryFetcher.manifest (C:\Program Files\nodejs\node_modules\npm\node_modules\pacote\lib\registry.js:128:23)
+36 verbose stack     at async #fetchManifest (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1227:20)
+36 verbose stack     at async #nodeFromEdge (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1065:19)
+36 verbose stack     at async #buildDepStep (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:929:11)
+36 verbose stack     at async Arborist.buildIdealTree (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:182:7)
+36 verbose stack     at async Promise.all (index 1)
+36 verbose stack     at async Arborist.reify (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:114:5)
+37 error code EPERM
+38 error syscall unlink
+39 error path G:\Node\FinalExam\.npm-cache\_cacache\tmp\1c77c756
+40 error errno EPERM
+41 error FetchError: Invalid response body while trying to fetch https://registry.npmjs.org/@vitejs%2fplugin-react: EPERM: operation not permitted, unlink 'G:\Node\FinalExam\.npm-cache\_cacache\tmp\1c77c756'
+41 error     at C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\body.js:170:15
+41 error     at async Response.json (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\body.js:75:17)
+41 error     at async RegistryFetcher.packument (C:\Program Files\nodejs\node_modules\npm\node_modules\pacote\lib\registry.js:98:25)
+41 error     at async RegistryFetcher.manifest (C:\Program Files\nodejs\node_modules\npm\node_modules\pacote\lib\registry.js:128:23)
+41 error     at async #fetchManifest (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1227:20)
+41 error     at async #nodeFromEdge (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1065:19)
+41 error     at async #buildDepStep (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:929:11)
+41 error     at async Arborist.buildIdealTree (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:182:7)
+41 error     at async Promise.all (index 1)
+41 error     at async Arborist.reify (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\reify.js:114:5) {
+41 error   code: 'EPERM',
+41 error   errno: 'EPERM',
+41 error   syscall: 'unlink',
+41 error   path: 'G:\\Node\\FinalExam\\.npm-cache\\_cacache\\tmp\\1c77c756',
+41 error   type: 'system',
+41 error   requiredBy: '.'
+41 error }
+42 error
+42 error The operation was rejected by your operating system.
+42 error It's possible that the file was already in use (by a text editor or antivirus),
+42 error or that you lack permissions to access it.
+42 error
+42 error If you believe this might be a permissions issue, please double-check the
+42 error permissions of the file and its containing directories, or try running
+42 error the command again as root/Administrator.
+43 silly unfinished npm timer reify 1781501424632
+44 silly unfinished npm timer reify:loadTrees 1781501424635
+45 verbose cwd G:\Node\FinalExam
+46 verbose os Windows_NT 10.0.26200
+47 verbose node v24.12.0
+48 verbose npm  v11.6.2
+49 notice
+49 notice New minor version of npm available! 11.6.2 -> 11.17.0
+49 notice Changelog: https://github.com/npm/cli/releases/tag/v11.17.0
+49 notice To update run: npm install -g npm@11.17.0
+49 notice  { force: true, Symbol(proc-log.meta): true }
+50 verbose exit 1
+51 verbose code 1
+52 error A complete log of this run can be found in: G:\Node\FinalExam\.npm-cache\_logs\2026-06-15T05_30_21_969Z-debug-0.log
